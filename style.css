@@ -331,7 +331,7 @@ aside.callout.keep{background:#f7efe6; border-left-color:var(--accent)}
 .overlay{position:fixed; inset:0; z-index:60; background:var(--paper); display:flex; flex-direction:column}
 .overlay[hidden]{display:none}
 .search-top{display:flex; align-items:center; gap:8px; padding:8px 10px; border-bottom:1px solid var(--line); background:#fff}
-#q{
+#search-input{
   flex:1; height:44px; border:0; background:#f4f1ec; border-radius:11px; padding:0 14px;
   font:inherit; font-size:16px; color:var(--ink); outline:none;
 }

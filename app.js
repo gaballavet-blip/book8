@@ -6,7 +6,7 @@
   var app = document.getElementById('app');
   var barTitle = document.getElementById('bartitle');
   var searchEl = document.getElementById('search');
-  var qEl = document.getElementById('q');
+  var qEl = document.getElementById('search-input');
   var resEl = document.getElementById('results');
   var lb = document.getElementById('lightbox');
   var lbimg = document.getElementById('lbimg');
