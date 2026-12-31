@@ -1,5 +1,6 @@
 /* Chapter 8 · Respiratory System — interactive reader */
 (function () {
+  var STUDENTS_URL = "https://gaballavet-blip.github.io/site/students.html";
   'use strict';
 
   var B = window.BOOK;
@@ -445,6 +446,9 @@
       document.title = 'Chapter 8 \u00b7 Respiratory System \u2014 Pathology with Sketches';
       window.scrollTo(0, 0);
     }
+
+    var bk = document.getElementById("back");
+    if (bk) bk.setAttribute("href", (parts[0] === "t" || parts[0] === "map") ? "#/" : STUDENTS_URL);
   }
 
   /* ------------------------------------------------ events */
